@@ -177,6 +177,19 @@ Human review should remain part of the final approval workflow, especially for:
 AI should support decision-making rather than completely replace human judgment.
 
 ---
+## Business KPI Considerations
+
+The effectiveness of the proposed AI solution can also be monitored using business KPIs (Key Performance Indicators).
+
+Important KPIs may include:
+- loan default rate
+- approval processing time
+- operational efficiency
+- customer approval turnaround time
+- prediction accuracy
+- reduction in financial losses
+
+Tracking these KPIs can help financial institutions measure the business impact and operational effectiveness of the AI system over time.
 
 ## 7. Responsible AI Considerations
 
